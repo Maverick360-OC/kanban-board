@@ -1,0 +1,114 @@
+{
+  "tasks": [
+    {
+      "id": "task-011",
+      "title": "Create SMS Copywriter Skill",
+      "description": "Created custom SMS Copywriter skill after discovering repository files were corrupted.\n\nFeatures:\n- Commands: /sms copy, /sms headline, /sms email, /sms vsl, /sms social\n- Aligned with SMS philosophy: clarity over speed, finish what matters\n- Frameworks: PAS, AIDA, Story-Problem-Solution, Before-After-Bridge\n- Voice guidelines for 50+ segment seeking simplicity\n- Output formats for headlines, emails, VSLs, sales pages, social content\n\nLocation: skills/sms-copywriter/SKILL.md\n\nNote: Original repository downloads were corrupted - built custom instead.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["skill", "sms", "copywriting", "content-creation"],
+      "createdAt": "2026-04-27T04:17:00.000Z",
+      "updatedAt": "2026-04-27T04:17:00.000Z"
+    },
+    {
+      "id": "task-001",
+      "title": "Seed Second Brain with foundational documents",
+      "description": "Created core knowledge base documents:\n- SMS Brand Guidelines\n- ECS Brand Guidelines\n- Content Production Workflow\n- Daily Operations Checklist\n\nAll documents include proper tagging and cross-linking.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["second-brain", "documentation", "foundation"],
+      "createdAt": "2026-04-05T03:00:00.000Z",
+      "updatedAt": "2026-04-05T03:00:00.000Z"
+    },
+    {
+      "id": "task-002",
+      "title": "Review and publish ECS draft articles",
+      "description": "⚠️ PIPELINE SYNC ISSUE DETECTED (Apr 24):\nKanban shows articles in Review, but local pipeline folders are empty.\n\nArticles mentioned:\n- Lake Hartwell Fishing\n- Clemson Partnerships\n- Downtown Revival\n- Anderson Connectivity Trail\n- Signature Foods Investment\n\nACTION NEEDED:\n- Check if articles exist in Letterman but not pulled locally\n- Run: ./scripts/pipeline-dashboard.sh sync\n- Either import from Letterman OR update Kanban to reflect reality",
+      "status": "Blocked",
+      "priority": "High",
+      "tags": ["ecs", "content", "letterman", "sync-issue"],
+      "createdAt": "2026-04-05T03:00:00.000Z",
+      "updatedAt": "2026-04-24T03:00:00.000Z"
+    },
+    {
+      "id": "task-003",
+      "title": "Set up calendar integration",
+      "description": "Enable automatic calendar checking for morning/evening greetings. Currently manual.",
+      "status": "Backlog",
+      "priority": "Low",
+      "tags": ["automation", "integration"],
+      "createdAt": "2026-04-05T03:00:00.000Z",
+      "updatedAt": "2026-04-05T03:00:00.000Z"
+    },
+    {
+      "id": "task-004",
+      "title": "Create ECS Content Calendar Template",
+      "description": "Build standardized content calendar for Electric City Shoutouts with weekly themes, local event tracking, and publishing schedule.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["ecs", "content-calendar", "organization"],
+      "createdAt": "2026-04-06T03:00:00.000Z",
+      "updatedAt": "2026-04-18T03:00:00.000Z"
+    },
+    {
+      "id": "task-005",
+      "title": "Build Article Pipeline Automation",
+      "description": "Completed article-pipeline.sh script with:\n- SMS and ECS templates (Problem→Insight→Solution and Local News formats)\n- Draft → Review → Publish workflow\n- Auto-archiving to Second Brain\n- Pipeline statistics tracking\n- Full CLI interface with colored output\n\nUsage: ./scripts/article-pipeline.sh [command]\nSee content-pipeline/README.md for full documentation.",
+      "status": "Done",
+      "priority": "Medium",
+      "tags": ["automation", "letterman", "workflow"],
+      "createdAt": "2026-04-06T03:00:00.000Z",
+      "updatedAt": "2026-04-18T03:00:00.000Z"
+    },
+    {
+      "id": "task-006",
+      "title": "Create ECS HTML/SEO/AEO Article Template",
+      "description": "Created standardized article format for Electric City Shoutouts:\n- ECS-ARTICLE-TEMPLATE.md with complete HTML structure\n- Schema templates for Events and LocalBusiness\n- SEO field specifications\n- Embedded link best practices\n- Content formatting guidelines\n- create-ecs-article.sh helper script\n\nAll future ECS articles now follow this standardized format.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["ecs", "template", "seo", "aeo", "documentation"],
+      "createdAt": "2026-04-19T03:00:00.000Z",
+      "updatedAt": "2026-04-19T03:00:00.000Z"
+    },
+    {
+      "id": "task-007",
+      "title": "Create The Dream Life Goal Skill",
+      "description": "Replaced rough dream-lifestyle draft with cleaned The Dream Life Goal skill based on uploaded version and Lane's final preferences:\n- Command: /dream life\n- Save results to file under memory/dream-life-goals/\n- Stop after calculation and ask before continuing into action plan\n- Removed automatic reminder/cron behavior\n- Kept coaching flow and exact-number lifestyle questions\n\nAudience: anyone. Category: sales/coaching.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["skill", "lifestyle", "income-planning", "sales"],
+      "createdAt": "2026-04-20T03:00:00.000Z",
+      "updatedAt": "2026-04-20T03:15:00.000Z"
+    },
+    {
+      "id": "task-008",
+      "title": "Create Dream Life Action Plan Template",
+      "description": "Created DREAM-LIFE-ACTION-PLAN.md template that maps 3 paths to Lane's first $5k/month:\n- Path A: High-ticket service model\n- Path B: Audience + membership model\n- Path C: Mixed ecosystem model\n\nIncludes staged milestones: $5k → $10k → $15k → $25.5k\nDecision framework and weekly/monthly/quarterly action steps.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["planning", "income", "sms", "strategy"],
+      "createdAt": "2026-04-21T03:00:00.000Z",
+      "updatedAt": "2026-04-21T03:00:00.000Z"
+    },
+    {
+      "id": "task-009",
+      "title": "Create Vercel Deployment Helper",
+      "description": "Built vercel-deploy.sh script and VERCEL-SETUP.md guide:\n- One-command deployment for Kanban and Second Brain\n- Pre-flight checks (CLI installed, logged in, project valid)\n- Support for preview and production deployments\n- Environment variable handling\n- Local build option\n\nAddresses 'Add Vercel' build priority.",
+      "status": "Done",
+      "priority": "High",
+      "tags": ["vercel", "deployment", "automation", "kanban", "second-brain"],
+      "createdAt": "2026-04-22T03:00:00.000Z",
+      "updatedAt": "2026-04-22T03:00:00.000Z"
+    },
+    {
+      "id": "task-010",
+      "title": "Create Content Pipeline Dashboard",
+      "description": "Built pipeline-dashboard.sh for visibility into content workflow:\n\nFeatures:\n- ./scripts/pipeline-dashboard.sh status → Full visual dashboard\n- ./scripts/pipeline-dashboard.sh sms → SMS-only view\n- ./scripts/pipeline-dashboard.sh ecs → ECS-only view\n- ./scripts/pipeline-dashboard.sh sync → Detect Kanban/pipeline mismatches\n- ./scripts/pipeline-dashboard.sh report → Markdown report for standups\n\nWhy it matters:\n- Caught sync issue with task-002 (articles tracked but not in pipeline)\n- Prevents 'ghost tasks' where work is tracked but doesn't exist\n- Gives quick visibility without digging through folders\n\nNext: Use dashboard in daily standups to ensure pipeline reality matches Kanban",
+      "status": "Done",
+      "priority": "Medium",
+      "tags": ["automation", "content-pipeline", "visibility", "dashboard"],
+      "createdAt": "2026-04-24T03:00:00.000Z",
+      "updatedAt": "2026-04-24T03:00:00.000Z"
+    }
+  ]
+}
